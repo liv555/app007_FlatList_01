@@ -1,0 +1,22 @@
+[
+  { "id": "1",  "nome": "Brasil",           "capital": "Brasília",          "populacao": "215,3 M" },
+  { "id": "2",  "nome": "Argentina",        "capital": "Buenos Aires",      "populacao": "46,7 M"  },
+  { "id": "3",  "nome": "Portugal",         "capital": "Lisboa",            "populacao": "10,3 M"  },
+  { "id": "4",  "nome": "Alemanha",         "capital": "Berlim",            "populacao": "84,1 M"  },
+  { "id": "5",  "nome": "França",           "capital": "Paris",             "populacao": "68,4 M"  },
+  { "id": "6",  "nome": "Itália",           "capital": "Roma",              "populacao": "59,5 M"  },
+  { "id": "7",  "nome": "Espanha",          "capital": "Madri",             "populacao": "47,8 M"  },
+  { "id": "8",  "nome": "Estados Unidos",   "capital": "Washington D.C.",   "populacao": "335,9 M" },
+  { "id": "9",  "nome": "Japão",            "capital": "Tóquio",            "populacao": "123,3 M" },
+  { "id": "10", "nome": "China",            "capital": "Pequim",            "populacao": "1,41 B"  },
+  { "id": "11", "nome": "Índia",            "capital": "Nova Delhi",        "populacao": "1,44 B"  },
+  { "id": "12", "nome": "México",           "capital": "Cidade do México",  "populacao": "130,2 M" },
+  { "id": "13", "nome": "Canadá",           "capital": "Ottawa",            "populacao": "40,1 M"  },
+  { "id": "14", "nome": "Austrália",        "capital": "Camberra",          "populacao": "26,5 M"  },
+  { "id": "15", "nome": "Rússia",           "capital": "Moscou",            "populacao": "143,8 M" },
+  { "id": "16", "nome": "África do Sul",    "capital": "Pretória",          "populacao": "62,0 M"  },
+  { "id": "17", "nome": "Egito",            "capital": "Cairo",             "populacao": "107,7 M" },
+  { "id": "18", "nome": "Coreia do Sul",    "capital": "Seul",              "populacao": "51,7 M"  },
+  { "id": "19", "nome": "Turquia",          "capital": "Ancara",            "populacao": "85,8 M"  },
+  { "id": "20", "nome": "Colômbia",         "capital": "Bogotá",            "populacao": "52,2 M"  }
+]
